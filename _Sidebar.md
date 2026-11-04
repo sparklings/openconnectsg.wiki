@@ -1,6 +1,7 @@
 ### Navigation
 
 * **[[Home]]**
+* **[[Multi-Vendor-VPN-Gateway-Auto-Detection]]**
 * **[[Windows-DPAPI-Technical-Guide]]**
 * **[[Windows-ICACLS-Technical-Guide]]**
 

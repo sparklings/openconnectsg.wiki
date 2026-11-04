@@ -6,6 +6,9 @@ Welcome to the official technical documentation wiki for **OpenConnectSg**, an e
 
 ## 📚 Featured Technical Guides
 
+* **[[Multi-Vendor-VPN-Gateway-Auto-Detection]]**  
+  *Deep-probe VPN gateway signature auto-detection (Cisco AnyConnect vs Fortinet), dynamic WebVPN tunnel group (`authgroup`) discovery, and protocol formulation engine.*
+
 * **[[Windows-DPAPI-Technical-Guide]]**  
   *Deep-dive engineering specification on Windows Data Protection API (DPAPI), `LocalMachine` scope, NTFS ACL hardening, and zero-plaintext credential persistence.*
 
